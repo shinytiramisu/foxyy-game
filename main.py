@@ -1,22 +1,21 @@
 import pygame
 
-#initialize pygame 
-
+#Initializing pygame
 pygame.init()
 
-#window dimensions
-
+#Creating window dimensions for foxy
 WIDTH = 800
 HEIGHT = 600
 
-screen = pygame.display.set_mode((WIDTH,HEIGHT))
-screen.fill((34,123,40))
+#Creating a screen and adding colour
+screen  = pygame.display.set_mode((WIDTH, HEIGHT))
+forest_Color = pygame.Color(121,207,60)
 
-#Set window title 
 
-pygame.display.set_caption("FOXY")
+#Setting title of game 
+pygame.display.set_caption("Foxy - Survive the forest")
 
-#Main game loop
+#Main game loop 
 
 running = True
 
@@ -25,4 +24,11 @@ while running:
         if event.type == pygame.QUIT:
             running = False
 
+#adding colour to game
+    screen.fill(forest_Color)
+
+#Rendering the game 
+    pygame.display.flip()
+
+    
 pygame.quit()
